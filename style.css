@@ -43,3 +43,4 @@ footer{padding:34px var(--pad) 48px;font-size:16px;color:#c3cbdb}footer details{
 @media(max-width:760px){.vs .yr td:not(.word){font-size:17px;letter-spacing:-.02em}.vs.three-col .yr td:not(.word){font-size:22px}.white>.in details{margin-top:22px}}
 @media(max-width:760px){.people{grid-template-columns:minmax(0,1fr)}.people li{min-height:0}}
 #hud p{max-width:none;flex:none}#hud b{white-space:nowrap}#hud .gap span{display:block;max-width:11em}
+.logo{align-items:center!important;gap:9px!important}.logo svg{width:46px;height:39px;margin:-6px 0;flex:none}
